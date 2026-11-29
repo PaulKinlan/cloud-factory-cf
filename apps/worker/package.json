@@ -16,15 +16,15 @@
     "test:unit": "vitest run --config vitest.unit.config.ts"
   },
   "dependencies": {
-    "@cloudflare/computer": "^0.5.1",
+    "@cloudflare/computer": "^0.11.4",
     "@factory-cloud/sdk": "^0.1.0",
     "@factory-cloud/canvas-model": "^0.1.0"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "^1.4.4",
-    "@cloudflare/workers-types": "^5.20261018.1",
-    "typescript": "^5.9.3",
-    "vitest": "^4.1.12",
-    "wrangler": "^4.151.1"
+    "@cloudflare/vitest-plugin": "^1.9.2",
+    "@cloudflare/workers-types": "^5.20261125.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.168.0"
   }
 }
