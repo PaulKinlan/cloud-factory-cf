@@ -14,9 +14,9 @@
     "test:changed": "vitest run --changed $(git merge-base origin/main HEAD 2>/dev/null || echo HEAD)"
   },
   "devDependencies": {
-    "typescript": "^5.9.3",
-    "vite": "^8.3.4",
-    "vitest": "^4.1.12"
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "@factory-cloud/canvas-model": "^0.1.0"
